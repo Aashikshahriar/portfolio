@@ -7,11 +7,6 @@ export type UnderReviewWork = {
 // Ordered with 1st-revision works first, as requested.
 export const underReview: UnderReviewWork[] = [
   {
-    title:
-      "SPARSE-TIME: Saliency-Projected Low-Rank Temporal Modeling for Efficient and Interpretable Time Series Prediction",
-    status: "1st Revision",
-  },
-  {
     title: "Resolution-Aware Audio Deepfake Detection via Cross-Scale Attention and Consistency Learning",
     status: "1st Revision",
     relatedPublicationId: "audio-deepfake",

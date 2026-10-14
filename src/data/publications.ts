@@ -21,7 +21,18 @@ export const publications: Publication[] = [
     type: "journal",
     title:
       "Interpretable Physics-Guided Region-Aware Attention Learning for Series and Shunt Resistance Estimation from Photovoltaic I-V Characteristics",
-    authors: "Khondakar Ashik Shahriar*, Md. Mahmud Akon, Mostafizur Rahman",
+    authors: "Khondakar Ashik Shahriar*, Md Mahmud Akon, Md Mostafizur Rahman",
+    venue: "Engineering Research Express, IOP Publishing",
+    year: 2026,
+    link: "https://iopscience.iop.org/article/10.1088/2631-8695/aead4c",
+    highlight: true,
+  },
+  {
+    id: "sparse-time",
+    type: "journal",
+    title:
+      "SPARSE-TIME: Saliency-Projected Low-Rank Temporal Modeling for Efficient and Interpretable Time Series Prediction",
+    authors: "Khondakar Ashik Shahriar*",
     venue: "Engineering Research Express, IOP Publishing",
     year: 2026,
     highlight: true,
