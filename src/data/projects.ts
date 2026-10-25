@@ -42,6 +42,42 @@ export const projects: Project[] = [
     demoUrl: "https://aashikshahriar.github.io/svd_visualizer/",
   },
   {
+    name: "OptimizationLand",
+    tagline: "Pick a terrain, drop a hiker, and watch optimizers find their way down.",
+    description:
+      "An interactive lab for the geometry of optimization: classic loss surfaces such as Rosenbrock, Himmelblau, Rastrigin, and Beale are computed from their real formulas with exact gradients and curvature, and you click anywhere to start gradient descent, momentum, RMSProp, or Adam and watch the trajectory unfold in 2D contours and 3D. Basin maps, saddle points, divergence, and noisy gradients are all explorable, alongside short chapters that pair each idea with its equation and a toy to play with.",
+    tech: ["React", "Three.js", "KaTeX", "TypeScript"],
+    repoUrl: "https://github.com/Aashikshahriar/loss_landscape",
+    demoUrl: "https://aashikshahriar.github.io/loss_landscape/",
+  },
+  {
+    name: "AttentionScope",
+    tagline: "Look inside a transformer's attention, head by head.",
+    description:
+      "An interpretability workspace for transformer attention: browse every layer and head of GPT-2 small from checksum-verified precomputed runs, or run Pythia-14m live in the browser on your own text. Measures entropy, attention distance, previous-token and sink scores, head similarity, attention rollout, and the logit lens, and supports head ablations that re-run the real forward pass, with every export carrying full provenance. Careful throughout to show where heads read from without overclaiming why the model predicts what it does.",
+    tech: ["React", "Transformers.js", "GPT-2", "Pythia", "Interpretability"],
+    repoUrl: "https://github.com/Aashikshahriar/attentionscope",
+    demoUrl: "https://aashikshahriar.github.io/attentionscope/",
+  },
+  {
+    name: "DiffusionLabs",
+    tagline: "The science of diffusion models, computed live in your browser.",
+    description:
+      "A hands-on lab for generative diffusion: noise your own images with exact Gaussian forward processes, design and compare β schedules (linear, cosine, sigmoid, custom) through their ᾱ and log-SNR curves, and sample 2D Gaussian mixtures with exact scores via reverse SDEs, probability-flow ODEs, Langevin, DDPM, and DDIM. A small MNIST DDPM runs in the browser through ONNX Runtime Web, and every result is badged as live, analytic, or precomputed, backed by runtime self-tests.",
+    tech: ["React", "ONNX Runtime Web", "KaTeX", "Diffusion Models"],
+    repoUrl: "https://github.com/Aashikshahriar/diffusionlab",
+    demoUrl: "https://aashikshahriar.github.io/diffusionlab/",
+  },
+  {
+    name: "LatentScope",
+    tagline: "Visualize and compare high-dimensional ML representations.",
+    description:
+      "A scientific workspace for embeddings: load built-in datasets (sentence embeddings, handwritten digits, Swiss roll, Iris) or your own, project them with PCA, t-SNE, or UMAP in an interactive 3D view, and judge each projection with trustworthiness and neighbourhood-preservation metrics. Compares representations against each other with representational similarity analysis, supports lasso selection, clustering, and per-run history, and processes everything locally in the browser.",
+    tech: ["React", "Three.js", "Transformers.js", "UMAP", "t-SNE"],
+    repoUrl: "https://github.com/Aashikshahriar/latentscope",
+    demoUrl: "https://aashikshahriar.github.io/latentscope/",
+  },
+  {
     name: "SmartRideSharing",
     tagline: "An AI-powered intelligent ride-sharing platform.",
     description:
