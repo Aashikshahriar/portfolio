@@ -7,11 +7,6 @@ export type UnderReviewWork = {
 // Ordered with 1st-revision works first, as requested.
 export const underReview: UnderReviewWork[] = [
   {
-    title: "Resolution-Aware Audio Deepfake Detection via Cross-Scale Attention and Consistency Learning",
-    status: "1st Revision",
-    relatedPublicationId: "audio-deepfake",
-  },
-  {
     title: "Physics-Informed Deep Spectral Framework on Raman Spectroscopy",
     status: "Under Review",
     relatedPublicationId: "raman-spectroscopy",

@@ -14,7 +14,7 @@ export type SocialLink = {
 
 export const profile = {
   name: "Khondakar Ashik Shahriar",
-  title: "Machine Learning Engineer | Research Assistant",
+  title: "Incoming PhD Student, ECE @ Michigan State University | Machine Learning Engineer",
   shortBio:
     "I work on machine learning for biomedical signal processing, medical imaging, and wireless communications — Where mathematics meets real-world applications.",
   location: "Dhaka, Bangladesh",
@@ -54,6 +54,13 @@ export const profile = {
   ] satisfies SocialLink[],
 
   education: [
+    {
+      institution: "Michigan State University",
+      location: "East Lansing, Michigan, USA",
+      degree: "PhD in Electrical and Computer Engineering (Incoming)",
+      period: "Incoming",
+      details: ["Department of Electrical and Computer Engineering"],
+    },
     {
       institution: "Bangladesh University of Engineering and Technology (BUET)",
       location: "Dhaka, Bangladesh",

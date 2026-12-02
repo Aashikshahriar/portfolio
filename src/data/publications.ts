@@ -39,6 +39,17 @@ export const publications: Publication[] = [
     badge: "Just Accepted",
   },
   {
+    id: "audio-deepfake",
+    type: "journal",
+    title: "Lightweight Resolution-Aware Audio Deepfake Detection via Cross-Scale Attention and Consistency Learning",
+    authors: "Khondakar Ashik Shahriar*",
+    venue: "PLOS One",
+    year: 2026,
+    link: "https://arxiv.org/abs/2601.06560",
+    highlight: true,
+    badge: "Just Accepted",
+  },
+  {
     id: "glioma-grade-classification",
     type: "journal",
     title: "Glioma Grade Classification: Hypertuned CNN with Saliency-Based Insight from MRI",
@@ -186,15 +197,6 @@ export const publications: Publication[] = [
     venue: "IEEE WIECON-ECE 2025",
     year: 2025,
     link: "https://ieeexplore.ieee.org/abstract/document/11526317",
-  },
-  {
-    id: "audio-deepfake",
-    type: "pre-print",
-    title: "Lightweight Resolution-Aware Audio Deepfake Detection via Cross-Scale Attention and Consistency Learning",
-    authors: "Khondakar Ashik Shahriar*",
-    venue: "arXiv",
-    year: 2026,
-    link: "https://arxiv.org/abs/2601.06560",
   },
   {
     id: "pediatric-teledermatology",
